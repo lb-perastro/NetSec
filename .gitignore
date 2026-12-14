@@ -1,0 +1,33 @@
+# python
+__pycache__/
+*.pyc
+netsec/
+notes.txt
+figures/
+# private keys and TLS material - never commit
+*.key
+*.pem
+LAB1/task3/server.crt
+
+# Tor hidden-service identity, data and logs
+LAB1/task5/hs_dir/
+LAB1/task5/tor_data/
+LAB1/task5/netsec.auth
+*.log
+passphrase.txt
+
+# captures and course material (kept locally, not in the repo)
+*.pcap
+*.pcapng
+*.pdf
+*.docx
+
+# old solutions and backups
+old/
+*_old.docx
+
+# os
+.DS_Store
+
+# keep the per-task flags tracked despite broad rules above
+!**/flag.txt
